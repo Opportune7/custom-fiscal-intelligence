@@ -1,41 +1,36 @@
-VERSION 3 VALIDATION — 23 November 2026
+VERSION 3.2 VALIDATION - 26 December 2026
+Reproduce with: node tests/run.js
 
-PASS 4,872 unique lines and exact source joins
-PASS Benchmark equals assessment plus relief for every component
-PASS Payments reconcile and never exceed assessment
-PASS All ten renderers generate finite output
-PASS Global filters select consistent populations
-PASS Zero-change replay reproduces baseline
-PASS Higher duty increases liability and negative elasticity reduces value
-PASS Full relief removal reconstructs benchmark
-PASS Forecast horizons and intervals are valid
-PASS Empty filters return finite output
-PASS Live stream and deterministic snapshot restore
-PASS Sparse forecast uses complete monthly calendar
-PASS Every KPI has complete explanation and evidence
-PASS CIF separates FOB, freight and insurance
-PASS Surcharge uses duty, CISS uses FOB, ETLS respects origin
-PASS VAT uses explicit cascading component base
-PASS FOB profiles never double-charge CISS
-PASS Duty scenarios cascade into surcharge and VAT
-PASS Collection evidence matches headline, without double counting
-PASS Trade-only filters exclude unrelated receipt ledgers
-PASS Comparison uses equal calendar windows and exact bridge
-PASS Scenario detail rows reconcile to proposal and expected cash
-PASS Unchanged-policy projection reproduces the baseline
-PASS VAT 10 percent increases bills and projected cash
-PASS VAT cut produces separately defined cash forgone
-PASS Policy starts and phased coverage are respected
-PASS Targeted VAT changes leave other products unchanged
-PASS Policy forecast respects selected cutoff without future leakage
-PASS Behavioural sensitivity contains central forecast
-PASS Revenue shares and contributions reconcile to 100 percent
-PASS Forecast component totals reconcile to government cash totals
-PASS Short history and empty filters do not invent forecasts
-PASS Risk KPIs reconcile to follow-up records
-33 checks passed.
+PASS Line identifiers are unique
+PASS Every assessment and payment links to its parent
+PASS Benchmark equals assessment plus relief
+PASS Net payment never exceeds the assessment
+PASS Import CIF equals FOB plus freight plus insurance
+PASS Medical relief applies only to medicaments
+PASS Alcohol and tobacco receive no relief scheme
+PASS Regional preference requires ECOWAS origin
+PASS Crude oil and cocoa are mainly exported
+PASS Home use is the main import procedure
+PASS Open special-regime entries have no payment
+PASS Every overdue entry is an open entry
+PASS CISS and the 4% FOB charge are never both applied
+PASS Zero-change replay reproduces recorded bills
+PASS Unchanged policy equals the baseline
+PASS A higher VAT rate raises projected cash
+PASS A lower VAT rate produces cash forgone
+PASS A policy starting after the horizon has no effect
+PASS Component totals reconcile to projected cash
+PASS Range contains the central path at elasticity 0
+PASS Range contains the central path at elasticity -0.1
+PASS Range contains the central path at elasticity -0.6
+PASS Range contains the central path at elasticity -2
+PASS Range never assumes imports rise when tax rises
+PASS Revenue components sum to the total change
+PASS Resetting the live simulation restores the original records
+PASS The page asks search engines not to index it
+PASS The synthetic-data badge is never hidden
+28 passed, 0 failed
 
-Browser checks: all ten navigation tabs rendered; VAT10/VAT5 and typed VAT changes updated KPIs; behavioural mode updated results; KPI detail displayed monthly evidence; guide search filtered terms; save/load restored the six-month horizon; impact CSV downloaded. Revenue view has three KPI cards, no prior-year card, and a rendered donut. Mobile tables scroll internally. Browser error log empty at final inspection.
-Limit: tests validate demo arithmetic and UI, not official data accuracy, legal applicability or forecasting validity.
-
-VERSION 3.1: 33 regression checks passed after control changes. Browser verified opening the case, VAT10 results and graphs, downloaded text brief, return to assumptions, removed controls absent and no console errors. Download captures the reviewed brief so a simulated stream cannot change the downloaded case after review.
+Browser checks: all ten tabs rendered in Chromium with no page errors. Filters did not overlap at widths from 390 to 1920 pixels, and the synthetic-data badge was visible at each.
+Limit: tests validate demo arithmetic and data plausibility rules, not official data accuracy, legal applicability or forecasting validity.
+The version 3 and 3.1 reports are in the repository history. Their test scripts were not kept, so those results cannot be reproduced.

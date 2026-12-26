@@ -11,9 +11,9 @@ VERSION 3 POLICY REVIEW
 10. Policymaker guide explains the workflow, terminology, formulas, denominators and limits.
 
 Illustrative default population, 12-month mechanical VAT example:
-Baseline collections approximately NGN289.77bn.
-VAT10% approximately NGN314.65bn; additional cash NGN24.88bn; cash forgone zero.
-VAT5% approximately NGN264.89bn; cash forgone NGN24.88bn.
+Baseline collections approximately NGN242.07bn.
+VAT10% approximately NGN264.01bn; additional cash NGN21.95bn; cash forgone zero.
+VAT5% approximately NGN220.12bn; cash forgone NGN21.95bn.
 These are outputs from synthetic fixtures, not estimates of Nigeria's actual fiscal outcome.
 
 VERSION 3.1: Added View policy case pop-out with fiscal summary, two future-impact graphs, trade comparisons, all assumptions and scope, interpretation and brief download. Removed save/load and reproducible case controls.
